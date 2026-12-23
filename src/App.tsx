@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { WelcomeScreen } from '@/components/WelcomeScreen';
-import { MusicWall } from '@/components/MusicWall';
-import { BabyNote } from '@/components/NoteBoard';
-import { EasterEggGift } from '@/components/EasterEggGift';
+<MusicWall discovered={discovered} onDiscover={discover} />
+<EasterEggGift unlocked={discovered.size >= 9} />
+<BabyNote />
 
 export default function App() {
   const [started, setStarted] = useState(false);
